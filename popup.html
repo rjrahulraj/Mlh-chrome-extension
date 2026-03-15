@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Page Summarizer</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <!-- Header -->
+    <div class="header">
+      <div class="header-content">
+        <div class="logo-section">
+          <span class="logo">📄</span>
+          <div class="header-text">
+            <h1>Page Summarizer</h1>
+            <p class="subtitle">AI-powered summaries</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Main Content -->
+    <div class="main-content">
+      <!-- Button Section -->
+      <div class="button-section">
+        <button id="summarizeBtn" class="summarize-btn">
+          <span class="btn-icon">✨</span>
+          <span id="btnText">Summarize Page</span>
+        </button>
+      </div>
+
+      <!-- Loading Indicator -->
+      <div id="loadingIndicator" class="loading-state hidden">
+        <div class="loading-container">
+          <div class="animated-spinner">
+            <div class="spinner-circle"></div>
+          </div>
+          <p class="loading-text">Generating summary...</p>
+          <p class="loading-subtext">This usually takes 2-5 seconds</p>
+        </div>
+      </div>
+
+      <!-- Error Message -->
+      <div id="errorMessage" class="error-message hidden"></div>
+
+      <!-- Summary Result -->
+      <div id="resultContainer" class="result-container hidden">
+        <div class="result-header">
+          <h2>📝 Summary</h2>
+          <button id="copyBtn" class="copy-btn" title="Copy to clipboard">
+            <span class="copy-icon">📋</span>
+            <span class="copy-text">Copy</span>
+          </button>
+        </div>
+        <div id="summaryText" class="summary-text"></div>
+        <div class="result-footer">
+          <button id="newSummaryBtn" class="new-summary-btn">
+            <span>🔄 Generate Another</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Placeholder -->
+      <div id="placeholder" class="placeholder-container">
+        <div class="placeholder-icon">📰</div>
+        <h3>Ready to Summarize</h3>
+        <p>Click the button above to extract and summarize any webpage</p>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <div class="footer">
+      <p>💡 Works best on articles and documents</p>
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
